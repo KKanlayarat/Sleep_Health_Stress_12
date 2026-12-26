@@ -149,7 +149,7 @@ with tab3:
                 in_hr = st.number_input("อัตราการเต้นหัวใจ (bpm)", 50, 120, 72)
                 in_sys = st.number_input("ความดันตัวบน (Systolic BP)", 90, 180, 120)
                 in_dia = st.number_input("ความดันตัวล่าง (Diastolic BP)", 60, 120, 80)
-               in_disorder = st.selectbox("ภาวะผิดปกติการนอน", sorted(sleep_df["Sleep Disorder"].fillna("None").astype(str).unique()))
+                in_disorder = st.selectbox("ภาวะผิดปกติการนอน", sorted(sleep_df["Sleep Disorder"].fillna("None").astype(str).unique()))
 
             submitted = st.form_submit_button("ทำนายความเสี่ยงความเครียด")
 
